@@ -1,28 +1,18 @@
-# Myself-sujal-didwaniya
 🌟 Hey there, I’m Sujal — Welcome to My Data World!
 
 I’m a Data Science & Machine Learning enthusiast who believes data is more than numbers — it’s a story waiting to be told.
 Currently exploring the endless possibilities of Python, Power BI, and ML algorithms, I create projects that are simple, smart, and impactful.
 
-🌟 About Me
-
-   🎓 Lifelong learner chasing clarity in the chaos of data
-   💡 Passionate about turning raw datasets into meaningful insights
-
-
-
-📚 What I’m Learning & Building
-
-🤖 Machine Learning: From predictive models to real-world problem solving
-📊 Power BI Dashboards: Bringing insights to life with visuals that talk
-🐍 Python Data Analysis: Pandas, NumPy, Matplotlib — my daily toolkit
-🧠 AI + Automation: Exploring ways to save time & boost creativity
-🔗 SQL & Databases: Digging deep into structured data foundations
-
-
+🚀 On a journey to make data-driven decisions simple, powerful, and accessible.
+  
+## 📚 What I’m Learning & Building
+🤖 Machine Learning: From predictive models to real-world problem solving  
+📊 Power BI Dashboards: Bringing insights to life with visuals that talk  
+🐍 Python Data Analysis: Pandas, NumPy, Matplotlib — my daily toolkit  
+🧠 AI + Automation: Exploring ways to save time & boost creativity  
+🔗 SQL & Databases: Digging deep into structured data foundations  
 
 ⚡ My Tech Playground
-## 🛠️ Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
@@ -32,5 +22,6 @@ Currently exploring the endless possibilities of Python, Power BI, and ML algori
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-003B57?style=flat-square&logo=plotly&logoColor=white)
+
 
 
